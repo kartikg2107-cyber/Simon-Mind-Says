@@ -16,6 +16,16 @@ document.addEventListener("keypress",function(){
         levelup();
     }
 });
+let h1= document.querySelector("h1");
+
+h1.addEventListener("click",function(){
+    if(started==false){
+        console.log("Game is started");
+        started=true;
+
+        levelup();
+    }
+});
 
 function levelup(){
     userseq=[];
